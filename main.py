@@ -108,3 +108,4 @@ if __name__=="__main__":
     main()
 
 # Revision 2026-12-16: reviewed stdlib-only PNG output; logic unchanged.
+# Second revision 2026-12-16: confirmed caption and fluff placement before submit.
